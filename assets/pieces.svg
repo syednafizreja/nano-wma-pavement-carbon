@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 528" role="img">
+  <title>Four results. Fatigue life 19.3 yr. Year-15 tensile strain down by as much as 10.5 percent. Annualised carbon down 26.5 percent. Monte Carlo 14 to 43 percent.</title>
+  <desc>Hot mix is anchored at 15.0 years and a 10.0 mm rut. The nanosilica warm mix rut at year 15 is 5.6 mm. The production share of the carbon reduction is 0.172. Spearman rank correlation of the reduction with beta_f is 0.83.</desc>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0 H0 V24" fill="none" stroke="#121a26" stroke-width="1"/>
+    </pattern>
+    <clipPath id="board"><rect width="1200" height="528" rx="22"/></clipPath>
+  </defs>
+  <style>
+    .eye { fill: #66778a; font-family: "Segoe UI Mono", ui-monospace, Consolas, monospace; font-size: 12px; letter-spacing: 2.4px; }
+    .name { fill: #f4f1ea; font-family: Georgia, Palatino, "Times New Roman", serif; font-size: 26px; }
+    .sentence { fill: #93a0b0; font-family: "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; }
+    .result { fill: #f4f1ea; font-family: Georgia, Palatino, "Times New Roman", serif; font-size: 18px; }
+    .stat { fill: #f4f1ea; font-family: Georgia, Palatino, "Times New Roman", serif; font-size: 28px; }
+    .title { fill: #f4f1ea; font-family: Georgia, Palatino, "Times New Roman", serif; font-size: 22px; }
+    .note { fill: #93a0b0; font-family: "Segoe UI Mono", ui-monospace, Consolas, monospace; font-size: 12px; }
+    .sandnote { fill: #d2c0a0; font-family: Georgia, Palatino, "Times New Roman", serif; font-size: 16px; }
+    .label { fill: #66778a; font-family: "Segoe UI Mono", ui-monospace, Consolas, monospace; font-size: 12px; letter-spacing: 1.1px; }
+    .index { fill: #66778a; font-family: "Segoe UI Mono", ui-monospace, Consolas, monospace; font-size: 12px; letter-spacing: 1.6px; }
+    .steel { fill: none; stroke: #7f93a3; stroke-width: 1.2; stroke-linejoin: round; }
+    .member { fill: none; stroke: #c5d0d8; stroke-width: 1.6; stroke-linejoin: round; }
+    .fillayer { fill: #101820; stroke: #7f93a3; stroke-width: 1; }
+    .ridge { fill: none; stroke: #9fd8dc; stroke-width: 1.7; stroke-linecap: round; stroke-dasharray: 18 210; animation: glide 4.8s linear infinite; }
+    .bead { fill: #d8f7f6; }
+    .halo { fill: #9fd8dc; opacity: 0.28; }
+    .live { fill: #9fd8dc; animation: blink 2.8s ease-in-out infinite; }
+    .scan { fill: #d8f7f6; opacity: 0.20; }
+    .sandline { fill: none; stroke: #d2c0a0; stroke-width: 1.4; stroke-linecap: round; }
+    .sandmove { fill: none; stroke: #d2c0a0; stroke-width: 1.6; stroke-linecap: round; stroke-dasharray: 10 90; animation: glide 7s linear infinite; }
+    .bar { fill: #7f93a3; }
+    @keyframes glide { to { stroke-dashoffset: -166; } }
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.25; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .ridge, .live, .scan, .sandmove { animation: none; }
+      .mover { display: none; }
+    }</style>
+  
+    <g clip-path="url(#board)">
+    <rect width="1200" height="528" fill="#07090f"/>
+    <rect width="1200" height="528" fill="url(#grid)"/>
+    <path d="M28 28 H72 M28 28 V72 M1172 28 H1128 M1172 28 V72 M28 500 H72 M28 500 V456 M1172 500 H1128 M1172 500 V456" fill="none" stroke="#314458" stroke-width="1"/>
+    <circle class="live" cx="36" cy="36" r="3.2"/>
+    <text class="eye" x="48" y="40">FOUR RESULTS</text>
+    <circle class="mover" r="3.2" cy="48" fill="#9fd8dc"><animate attributeName="cx" dur="16s" repeatCount="indefinite" values="159;159;453;453;747;747;1041;1041;159" keyTimes="0;0.20;0.26;0.45;0.51;0.70;0.76;0.95;1"/></circle>
+    <g transform="translate(20 56)">
+      <rect width="278" height="448" rx="18" fill="#0c121b" stroke="#243246"/>
+      <text class="index" x="18.0" y="36.0">01</text>
+      <text class="title" x="18.0" y="72.0">Service life</text>
+      <text class="stat" x="18.0" y="114.0">19.3 yr</text>
+      <text class="note" x="18.0" y="140.0">N-WMA, fatigue</text>
+      <text class="label" x="18.0" y="188.0">HMA</text>
+      <rect class="bar" x="72" y="176" width="77.7" height="16" rx="2"/>
+      <text class="note" x="180.0" y="188.0">15.0 yr</text>
+      <text class="label" x="18.0" y="232.0">N-WMA</text>
+      <rect class="bar" x="72" y="220" width="100.0" height="16" rx="2"/>
+      <text class="note" x="180.0" y="232.0">19.3 yr</text>
+      <circle class="bead mover" r="3" cy="184"><animate attributeName="cy" values="184;184;228;228;184" keyTimes="0;0.35;0.5;0.85;1" dur="5s" repeatCount="indefinite"/><animate attributeName="cx" values="120;120;168;168;120" keyTimes="0;0.35;0.5;0.85;1" dur="5s" repeatCount="indefinite"/></circle>
+      <text class="note" x="18.0" y="328.0">rut depth 10.0 to 5.6 mm</text>
+      <text class="note" x="18.0" y="356.0">HMA anchored at 15.0 yr</text>
+      <text class="sandnote" x="18.0" y="384.0" fill="#d2c0a0">the years are illustrations</text>
+    </g>
+    <g transform="translate(314 56)">
+      <rect width="278" height="448" rx="18" fill="#0c121b" stroke="#243246"/>
+      <text class="index" x="18.0" y="36.0">02</text>
+      <text class="title" x="18.0" y="72.0">Tensile strain</text>
+      <text class="stat" x="18.0" y="114.0">-10.5%</text>
+      <text class="note" x="18.0" y="140.0">largest year-15 drop</text>
+      <text class="note" x="18.0" y="196.0">as built  -3.6 to -5.5%</text>
+      <text class="note" x="18.0" y="230.0">year 15  -6.8 to -10.5%</text>
+      <path d="M236 192 V226" class="steel"/>
+      <circle class="bead mover" r="3" cx="236"><animate attributeName="cy" values="192;192;226;226;192" keyTimes="0;0.4;0.55;0.9;1" dur="5s" repeatCount="indefinite"/></circle>
+      <text class="note" x="18.0" y="328.0">bottom of the asphalt</text>
+      <text class="note" x="18.0" y="356.0">twelve months</text>
+      <text class="sandnote" x="18.0" y="384.0" fill="#d2c0a0">elastic at 10 Hz</text>
+    </g>
+    <g transform="translate(608 56)">
+      <rect width="278" height="448" rx="18" fill="#0c121b" stroke="#243246"/>
+      <text class="index" x="18.0" y="36.0">03</text>
+      <text class="title" x="18.0" y="72.0">Annualised carbon</text>
+      <text class="stat" x="18.0" y="114.0">-26.5%</text>
+      <text class="note" x="18.0" y="140.0">A1-A3 per lane-km</text>
+      <text class="label" x="18.0" y="188.0">HMA</text>
+      <rect class="bar" x="78" y="176" width="120.0" height="16" rx="2"/>
+      <text class="note" x="210.0" y="188.0">4.41 t</text>
+      <text class="label" x="18.0" y="232.0">N-WMA</text>
+      <rect class="bar" x="78" y="220" width="88.4" height="16" rx="2"/>
+      <text class="note" x="210.0" y="232.0">3.25 t</text>
+      <circle class="bead mover" r="3"><animate attributeName="cy" values="184;184;228;228;184" keyTimes="0;0.35;0.5;0.85;1" dur="5.4s" repeatCount="indefinite"/><animate attributeName="cx" values="130;130;160;160;130" keyTimes="0;0.35;0.5;0.85;1" dur="5.4s" repeatCount="indefinite"/></circle>
+      <text class="note" x="18.0" y="328.0">production share 0.172</text>
+      <text class="note" x="18.0" y="356.0">per year</text>
+      <text class="sandnote" x="18.0" y="384.0" fill="#d2c0a0">A1-A3 of the asphalt</text>
+    </g>
+    <g transform="translate(902 56)">
+      <rect width="278" height="448" rx="18" fill="#0c121b" stroke="#243246"/>
+      <text class="index" x="18.0" y="36.0">04</text>
+      <text class="title" x="18.0" y="72.0">Monte Carlo</text>
+      <text class="stat" x="18.0" y="114.0">14 to 43%</text>
+      <text class="note" x="18.0" y="140.0">5th to 95th</text>
+      <text class="label" x="48.0" y="186.0" text-anchor="middle">14%</text>
+      <text class="label" x="196.0" y="186.0" text-anchor="middle">43%</text>
+      <path d="M48 214 H196" class="steel"/>
+      <circle class="bead mover" r="3.2" cy="214"><animate attributeName="cx" values="48;48;196;196;48" keyTimes="0;0.35;0.5;0.85;1" dur="6s" repeatCount="indefinite"/></circle>
+      <text class="note" x="18.0" y="328.0">1,500 draws, seed 2026</text>
+      <text class="note" x="18.0" y="356.0">Spearman 0.83 on beta_f</text>
+      <text class="sandnote" x="18.0" y="384.0" fill="#d2c0a0">not one measured mixture</text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="527" rx="22" fill="none" stroke="#243246"/>
+</svg>

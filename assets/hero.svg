@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 500" role="img">
+  <title>nano-wma-pavement-carbon. Fatigue life 15.0 yr to 19.3 yr. Annualised carbon 4.41 to 3.25 t. A reduction of 26.5 percent.</title>
+  <desc>The section is 120 mm of asphalt on base, subbase and subgrade, under a dual wheel. The moving line is the bottom of the asphalt. Service life is fatigue-governed.</desc>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0 H0 V24" fill="none" stroke="#121a26" stroke-width="1"/>
+    </pattern>
+    <clipPath id="board"><rect width="1200" height="500" rx="22"/></clipPath>
+  </defs>
+  <style>
+    .eye { fill: #66778a; font-family: "Segoe UI Mono", ui-monospace, Consolas, monospace; font-size: 12px; letter-spacing: 2.4px; }
+    .name { fill: #f4f1ea; font-family: Georgia, Palatino, "Times New Roman", serif; font-size: 26px; }
+    .sentence { fill: #93a0b0; font-family: "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; }
+    .result { fill: #f4f1ea; font-family: Georgia, Palatino, "Times New Roman", serif; font-size: 18px; }
+    .stat { fill: #f4f1ea; font-family: Georgia, Palatino, "Times New Roman", serif; font-size: 28px; }
+    .title { fill: #f4f1ea; font-family: Georgia, Palatino, "Times New Roman", serif; font-size: 22px; }
+    .note { fill: #93a0b0; font-family: "Segoe UI Mono", ui-monospace, Consolas, monospace; font-size: 12px; }
+    .sandnote { fill: #d2c0a0; font-family: Georgia, Palatino, "Times New Roman", serif; font-size: 16px; }
+    .label { fill: #66778a; font-family: "Segoe UI Mono", ui-monospace, Consolas, monospace; font-size: 12px; letter-spacing: 1.1px; }
+    .index { fill: #66778a; font-family: "Segoe UI Mono", ui-monospace, Consolas, monospace; font-size: 12px; letter-spacing: 1.6px; }
+    .steel { fill: none; stroke: #7f93a3; stroke-width: 1.2; stroke-linejoin: round; }
+    .member { fill: none; stroke: #c5d0d8; stroke-width: 1.6; stroke-linejoin: round; }
+    .fillayer { fill: #101820; stroke: #7f93a3; stroke-width: 1; }
+    .ridge { fill: none; stroke: #9fd8dc; stroke-width: 1.7; stroke-linecap: round; stroke-dasharray: 18 210; animation: glide 4.8s linear infinite; }
+    .bead { fill: #d8f7f6; }
+    .halo { fill: #9fd8dc; opacity: 0.28; }
+    .live { fill: #9fd8dc; animation: blink 2.8s ease-in-out infinite; }
+    .scan { fill: #d8f7f6; opacity: 0.20; }
+    .sandline { fill: none; stroke: #d2c0a0; stroke-width: 1.4; stroke-linecap: round; }
+    .sandmove { fill: none; stroke: #d2c0a0; stroke-width: 1.6; stroke-linecap: round; stroke-dasharray: 10 90; animation: glide 7s linear infinite; }
+    .bar { fill: #7f93a3; }
+    @keyframes glide { to { stroke-dashoffset: -166; } }
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.25; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .ridge, .live, .scan, .sandmove { animation: none; }
+      .mover { display: none; }
+    }</style>
+  
+    <g clip-path="url(#board)">
+    <rect width="1200" height="500" fill="#07090f"/>
+    <rect width="1200" height="500" fill="url(#grid)"/>
+    <path d="M28 28 H72 M28 28 V72 M1172 28 H1128 M1172 28 V72 M28 472 H72 M28 472 V428 M1172 472 H1128 M1172 472 V428" fill="none" stroke="#314458" stroke-width="1"/>
+    <circle class="live" cx="48" cy="68" r="3.4"/>
+    <text class="eye" x="62" y="72">PAVEMENT</text>
+    <text class="name" x="48.0" y="124.0">nano-wma-pavement-carbon</text>
+      <text class="sentence" x="48.0" y="176.0">Nanosilica warm mix against hot mix,</text>
+      <text class="sentence" x="48.0" y="198.0">on one lane-kilometre.</text>
+      <text class="result" x="48.0" y="262.0">Fatigue life 15.0 yr to 19.3 yr.</text>
+      <text class="result" x="48.0" y="298.0">Annualised carbon 4.41 to 3.25 t.</text>
+      <text class="result" x="48.0" y="334.0">A reduction of 26.5 percent.</text>
+    <g>
+      <rect x="548" y="24" width="620" height="452" rx="16" fill="#0c121b"/>
+      <rect class="scan mover" x="548" y="40" width="620" height="1.4">
+        <animate attributeName="y" values="40;460;40" dur="9s" repeatCount="indefinite"/>
+      </rect>
+      <text class="eye" x="572" y="56">SECTION</text>
+      <rect class="fillayer" x="640" y="148" width="250" height="48"/>
+      <rect class="fillayer" x="640" y="204" width="250" height="48"/>
+      <rect class="fillayer" x="640" y="260" width="250" height="48"/>
+      <rect class="fillayer" x="640" y="316" width="250" height="74"/>
+      <path id="fibre" d="M648 196 H882" class="ridge"/>
+      <rect x="720" y="128" width="36" height="14" fill="none" stroke="#c5d0d8" stroke-width="1.4"/>
+      <rect x="810" y="128" width="36" height="14" fill="none" stroke="#c5d0d8" stroke-width="1.4"/>
+      <circle class="halo mover" r="7" cy="196">
+        <animate attributeName="cx" values="660;660;870;870;660" keyTimes="0;0.35;0.5;0.85;1" dur="7s" repeatCount="indefinite"/>
+      </circle>
+      <circle class="bead mover" r="3.1" cy="196">
+        <animate attributeName="cx" values="660;660;870;870;660" keyTimes="0;0.35;0.5;0.85;1" dur="7s" repeatCount="indefinite"/>
+      </circle>
+      <text class="label" x="908.0" y="178.0">asphalt 120 mm</text>
+      <text class="label" x="908.0" y="234.0">base 350 mm</text>
+      <text class="label" x="908.0" y="290.0">subbase 300 mm</text>
+      <text class="label" x="908.0" y="358.0">subgrade to 6 m</text>
+      <text class="label" x="783.0" y="104.0" text-anchor="middle">dual wheel</text>
+    </g>
+  </g>
+  <rect x="548.5" y="24.5" width="619" height="451" rx="16" fill="none" stroke="#243246"/>
+  <rect x="0.5" y="0.5" width="1199" height="499" rx="22" fill="none" stroke="#243246"/>
+</svg>
